@@ -1,0 +1,21 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+venv/
+.env
+
+# Build and Distribution
+build/
+dist/
+KompresorPDF.egg-info/
+
+# Ghostscript Engine (Binary files)
+gswin64c.exe
+gsdll64.dll
+
+# OS files
+.DS_Store
+Thumbs.db
