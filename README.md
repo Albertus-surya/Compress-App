@@ -1,4 +1,4 @@
-# PDF Compressor - Internal Enterprise Tool
+# PDF Compressor - 
 
 Aplikasi desktop berbasis Windows untuk mengompresi file PDF secara offline guna menjaga keamanan dan privasi data perusahaan. Aplikasi ini menggunakan mesin Ghostscript untuk optimasi ukuran file secara maksimal.
 
@@ -14,11 +14,3 @@ Aplikasi desktop berbasis Windows untuk mengompresi file PDF secara offline guna
 ## Persyaratan Sistem
 * Windows 10/11 (64-bit).
 * Mesin Ghostscript (`gswin64c.exe` & `gsdll64.dll`) harus berada di folder aplikasi.
-
-## Panduan Pengembangan (Developer)
-
-### Persiapan Lingkungan
-1. Buat virtual environment:
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate
